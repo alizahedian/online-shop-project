@@ -53,7 +53,7 @@ Then open `http://localhost:8000` (or the port shown in your terminal) in your b
 
 ## 🌐 Live Demo
 
-Add your GitHub Pages link here after deployment.
+https://alizahedian.github.io/online-shop-project/
 
 ## 👤 Author
 
