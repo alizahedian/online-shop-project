@@ -87,7 +87,7 @@ body {
 
 .right-side-container {
     display: flex;
-    margin-left: calc(100vw - 610px);
+    margin-left: calc(100vw - 630px);
 }
 
 .shopping-cart-icon,
