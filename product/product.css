@@ -1,0 +1,142 @@
+@import url(../main.css);
+
+.main-section{
+    display: flex;
+}
+
+.product-image-container{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image{
+    border-radius: 25px;
+    max-height: 75vh;
+    width: 30vw;
+}
+
+.details-container{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.product-price{
+    font-size: larger;
+    font-weight: 600;
+    position: relative;
+    top: -60px;
+    text-align: right;
+    right: 30px;
+}
+
+.product-description{
+    margin-bottom: 30px;
+    font-weight: 900;
+}
+
+.color{
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--text-color);
+    display: inline-block;
+    margin: 20px 10px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.color:hover{
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.color-tick{
+    display: flex;
+    justify-self: center;
+    position: relative;
+    top: 50%;
+    transform: translate(0, -50%);
+    font-size: 2rem;
+    opacity: 0;
+    text-shadow: var(--text-outline);
+}
+
+.selected-color{
+    opacity: 1;
+}
+
+.size{
+    display: inline-block;
+    margin: 15px 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: var(--text-color);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.size:hover{
+    background-color: var(--text-color);
+    color: var(--background-color);
+}
+
+.selected-size{
+    background-color: var(--text-color);
+    color: var(--background-color);
+}
+
+.button-container{
+    width: 100%;
+}
+
+.add-to-cart-button{
+    margin-right: 30px;
+    color: var(--text-color);
+}
+
+.error-section{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    text-align: center;
+    width: 100%;
+}
+
+.error-title{
+    font-family: "Lato";
+    font-size: 1.5rem;
+}
+
+.error-text{
+    font-family: "Lato";
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+@media screen and (max-width:640px){
+    .main-section{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .product-image{
+        width: 80%;
+    }
+
+    .details-container{
+        width: 80%;
+        align-self: center;
+    }
+
+    .product-price{
+        position: initial;
+        text-align: left;
+    }
+
+    .add-to-cart-button{
+        margin-right: 0;
+    }
+}

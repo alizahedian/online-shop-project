@@ -1,0 +1,53 @@
+@import url(../main.css);
+
+.nodata-section{
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.nodata-heading{
+    font-size: 1.5rem;
+}
+
+.nodata-text{
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.main-section{
+    font-family: "Lato";
+    flex-direction: column;
+    width: 60%;
+    display: flex;
+    align-self: center;
+    max-height: fit-content;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.not-found{
+    max-height: initial;
+    justify-content: center;
+}
+
+.news-title{
+    font-weight: 4rem;
+    margin-top: 10px;
+}
+
+.news-subtitle{
+    margin-top: 5px;
+    font-weight: light;
+}
+
+.news-date{
+    text-align: right;
+    position: relative;
+    top: -50px;
+}
+
+.news-description{
+    text-align: justify;
+}

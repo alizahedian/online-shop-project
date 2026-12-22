@@ -1,0 +1,192 @@
+@import url(../main.css);
+
+.main-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-form {
+    width: 40%;
+    background-color: var(--form-color);
+    padding: 10px;
+    box-shadow: 1px 1px 5px var(--text-color);
+    border-radius: 25px;
+    font-family: "Lato";
+}
+
+.welcome-text {
+    text-align: center;
+    margin-top: 10px;
+    color: var(--text-color);
+}
+
+.welcome-login-text {
+    text-align: center;
+}
+
+.user-input-section:first-of-type {
+    margin-top: 20px;
+}
+
+
+.user-input-section:last-of-type {
+    margin-bottom: 20px;
+}
+
+.user-input-title {
+    padding: 0 5px;
+    position: absolute;
+    margin-top: 28px;
+    margin-left: 10px;
+    pointer-events: none;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    z-index: 2;
+    user-select: none;
+    -moz-user-select: none;
+}
+
+.selected-input-title {
+    margin-top: 7.5px;
+    font-size: smaller;
+}
+
+.selected-input-title::before {
+    content: "";
+    display: inline-block;
+    height: 2px;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 7.5px;
+    background-color: var(--form-color);
+    z-index: -1;
+}
+
+.user-input {
+    padding: 10px;
+    width: calc(100% - 24px);
+    margin-top: 15px;
+    border-radius: 10px;
+    outline: none;
+    border: 2px solid var(--form-color);
+    color: var(--text-color);
+    background-color: var(--background-color);
+    font-size: larger;
+}
+
+.user-input:focus {
+    border-color: var(--text-color);
+}
+
+.empty-input {
+    background-color: var(--error-color);
+    animation: empty-input 0.8s 1;
+}
+
+#address {
+    height: 50px;
+    resize: none;
+    line-height: 1.5rem;
+    text-align: justify;
+}
+
+#password,
+#repeat-password {
+    padding-right: 50px;
+    width: calc(100% - 64px);
+}
+
+.eye-icon {
+    color: var(--text-color);
+    float: right;
+    position: relative;
+    top: 24px;
+    right: 10px;
+    margin-bottom: -28px;
+    margin-left: -10px;
+    cursor: pointer;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.reveal-password {
+    background-color: var(--form-color);
+}
+
+.change-state-text {
+    margin-bottom: 15px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.signup-button-container,
+.change-password-button-container {
+    width: 100%;
+    margin: 10px 0;
+    display: flex;
+    justify-content: right;
+}
+
+.signup-button {
+    color: var(--text-color);
+}
+
+.change-login-button,
+.change-signup-button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.login-button {
+    color: var(--text-color);
+}
+
+.change-signup-button {
+    color: var(--text-color);
+}
+
+.buttons-handler {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.change-information-button,
+.change-pass-button,
+.logout-button {
+    background-color: transparent;
+    color: var(--text-color);
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+@keyframes empty-input {
+    0% {
+        background-color: var(--background-color);
+    }
+
+    33% {
+        background-color: var(--error-color);
+    }
+
+    66% {
+        background-color: var(--background-color);
+    }
+
+    100% {
+        background-color: var(--error-color);
+    }
+}
+
+@media screen and (max-width:640px) {
+    .main-form {
+        width: 75%;
+    }
+}
